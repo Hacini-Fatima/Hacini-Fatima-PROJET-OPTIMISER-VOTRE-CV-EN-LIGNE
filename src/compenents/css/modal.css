@@ -1,0 +1,18 @@
+.avatar{
+    width: 140px;
+    height: 120px;
+}
+
+.modal-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.centered-content {
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
